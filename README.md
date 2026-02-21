@@ -2,8 +2,8 @@
 
 ## مطورات المشروع:
 
-- **خولة المغربي** (Khawlah Al-Maghribi)
-- **حواء الدميني** (Hawa Al-Duminy)
+ (Khawlah Al-Maghribi)
+ (Hawa Al-Duminy)
 
 ---
 
